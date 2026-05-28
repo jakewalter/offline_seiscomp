@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Offline SeisComP
+Comment=Offline seismic data review using SeisComP
+Exec=/home/jwalter/offline_seiscomp/scripts/run.sh
+Icon=utilities-system-monitor
+Terminal=false
+Categories=Science;Education;
+StartupWMClass=offline_seiscomp
